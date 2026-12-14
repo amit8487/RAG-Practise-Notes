@@ -5,7 +5,6 @@ tiktoken
 langchain-community
 langchain-openai
 chromadb
-sentence-transformers
 pypdf
 python-dotenv
 pandas
@@ -15,3 +14,10 @@ python-docx
 docx2txt
 unstructured[docx]
 openpyxl
+jq
+matplotlib
+numpy
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
